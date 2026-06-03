@@ -1,0 +1,275 @@
+.vehicle-details-page{
+  width:100%;
+  min-height:100vh;
+  background:#f8fafc;
+  font-family:Inter,sans-serif;
+}
+
+/* HERO */
+
+.details-hero{
+  position:relative;
+  height:45vh;
+
+  background-image:
+  linear-gradient(rgba(5,5,140,.75),rgba(5,5,140,.75)),
+  url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.details-overlay{
+  position:absolute;
+  inset:0;
+}
+
+.details-hero-content{
+  position:relative;
+  z-index:2;
+
+  text-align:center;
+  color:white;
+}
+
+.details-hero-content h1{
+  font-size:60px;
+  font-weight:800;
+  margin-bottom:15px;
+}
+
+.details-hero-content p{
+  font-size:18px;
+  opacity:.9;
+}
+
+/* MAIN */
+
+.details-container{
+  width:90%;
+  max-width:1300px;
+
+  margin:auto;
+
+  padding:80px 0;
+
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+
+  gap:50px;
+}
+
+/* IMAGE */
+
+.details-image{
+  width:100%;
+  height:550px;
+
+  border-radius:30px;
+
+  overflow:hidden;
+
+  box-shadow:0 18px 45px rgba(0,0,0,.08);
+}
+
+.details-image img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+/* RIGHT */
+
+.vehicle-category{
+  display:inline-block;
+
+  background:rgba(5,5,140,.08);
+
+  color:#05058c;
+
+  padding:10px 18px;
+
+  border-radius:999px;
+
+  font-weight:700;
+
+  margin-bottom:20px;
+}
+
+.details-right h2{
+  font-size:52px;
+  color:#111827;
+
+  margin-bottom:20px;
+}
+
+.vehicle-description{
+  color:#6b7280;
+
+  line-height:1.9;
+
+  margin-bottom:35px;
+}
+
+/* FEATURES */
+
+.vehicle-features-details{
+  display:grid;
+
+  grid-template-columns:
+  repeat(2,1fr);
+
+  gap:18px;
+
+  margin-bottom:35px;
+}
+
+.feature-box{
+  background:white;
+
+  padding:22px;
+
+  border-radius:20px;
+
+  border:1px solid #e5e7eb;
+
+  box-shadow:0 8px 20px rgba(0,0,0,.04);
+}
+
+.feature-box h4{
+  color:#05058c;
+
+  margin-bottom:8px;
+
+  font-size:15px;
+}
+
+.feature-box p{
+  font-size:18px;
+  font-weight:700;
+  color:#111827;
+}
+
+/* PRICE */
+
+.price-box{
+  display:flex;
+  align-items:center;
+  gap:14px;
+
+  margin-bottom:35px;
+}
+
+.price-box h3{
+  font-size:42px;
+  color:#05058c;
+}
+
+.price-box span{
+  color:#6b7280;
+}
+
+/* BOOKING */
+
+.booking-box{
+  background:white;
+
+  padding:30px;
+
+  border-radius:25px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+  display:flex;
+  flex-direction:column;
+
+  gap:18px;
+}
+
+.booking-box input{
+  height:58px;
+
+  border-radius:14px;
+
+  border:1px solid #d1d5db;
+
+  padding:0 16px;
+
+  font-size:15px;
+
+  outline:none;
+}
+
+.booking-box button{
+  height:58px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:#05058c;
+
+  color:white;
+
+  font-size:16px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.booking-box button:hover{
+  background:#c9a343;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .details-container{
+    grid-template-columns:1fr;
+  }
+
+  .details-image{
+    height:420px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .details-hero-content h1{
+    font-size:42px;
+  }
+
+  .details-right h2{
+    font-size:38px;
+  }
+
+  .vehicle-features-details{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .details-hero{
+    height:38vh;
+  }
+
+  .details-hero-content h1{
+    font-size:32px;
+  }
+
+  .details-image{
+    height:300px;
+  }
+
+}

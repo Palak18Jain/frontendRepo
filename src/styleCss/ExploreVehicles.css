@@ -1,0 +1,163 @@
+.explore-page{
+  min-height:100vh;
+  background:#111827;
+  font-family:Inter,sans-serif;
+}
+
+/* HERO */
+
+.explore-hero{
+  height:340px;
+  position:relative;
+
+  background-image:
+  linear-gradient(rgba(5,5,140,.65),rgba(5,5,140,.65)),
+  url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=2021&auto=format&fit=crop");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.explore-overlay{
+  position:absolute;
+  inset:0;
+}
+
+.explore-hero-content{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  color:white;
+}
+
+.explore-hero-content h1{
+  font-size:55px;
+  font-weight:800;
+  margin-bottom:14px;
+}
+
+.explore-hero-content p{
+  font-size:18px;
+  opacity:.9;
+}
+
+/* CONTAINER */
+
+.explore-container{
+  max-width:1400px;
+  margin:auto;
+  padding:70px 20px;
+}
+
+/* GRID */
+
+.explore-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(4,minmax(0,1fr));
+
+  gap:22px;
+}
+
+/* CARD */
+
+.explore-card{
+  background:#161b22;
+
+  border-radius:22px;
+
+  overflow:hidden;
+
+  border:1px solid rgba(255,255,255,.08);
+
+  transition:.35s;
+
+  cursor:pointer;
+}
+
+.explore-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 18px 40px rgba(5,5,140,.25);
+}
+
+/* IMAGE */
+
+.explore-image-box{
+  width:100%;
+  height:210px;
+  overflow:hidden;
+}
+
+.explore-image-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+
+  transition:.5s;
+}
+
+.explore-card:hover .explore-image-box img{
+  transform:scale(1.06);
+}
+
+/* CONTENT */
+
+.explore-content{
+  padding:22px;
+}
+
+.explore-content h2{
+  color:white;
+  font-size:24px;
+  font-weight:700;
+  margin-bottom:18px;
+}
+
+/* BUTTON */
+
+.explore-btn{
+  width:100%;
+
+  border:none;
+
+  background:#05058c;
+  color:white;
+
+  padding:14px;
+
+  border-radius:14px;
+
+  font-size:15px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.explore-btn:hover{
+  background:#c9a343;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+  .explore-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:650px){
+
+  .explore-grid{
+    grid-template-columns:1fr;
+  }
+
+}

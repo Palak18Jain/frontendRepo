@@ -1,0 +1,278 @@
+/* =========================
+   MY BOOKINGS PAGE
+========================= */
+
+.my-booking-page{
+  width:100%;
+  min-height:100vh;
+  background:#f8fafc;
+  overflow-x:hidden;
+  font-family:Inter,sans-serif;
+}
+
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.booking-container{
+  width:100%;
+  max-width:1300px;
+
+  margin:auto;
+
+  padding:80px 20px;
+
+  display:flex;
+  flex-direction:column;
+  gap:35px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.booking-card{
+  background:white;
+
+  border-radius:28px;
+
+  overflow:hidden;
+
+  display:grid;
+
+  grid-template-columns:320px 1fr;
+
+  border:1px solid #e5e7eb;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+  transition:.4s;
+}
+
+.booking-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 45px rgba(5,5,140,.10);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.booking-image{
+  width:100%;
+  height:100%;
+}
+
+.booking-image img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.booking-content{
+  padding:35px;
+}
+
+.booking-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+
+  gap:20px;
+
+  margin-bottom:30px;
+}
+
+.booking-top h2{
+  font-size:32px;
+  color:#111827;
+
+  margin-bottom:14px;
+}
+
+.booking-top h3{
+  font-size:28px;
+  color:#05058c;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.booking-status{
+  display:inline-block;
+
+  padding:8px 18px;
+
+  border-radius:30px;
+
+  font-size:13px;
+  font-weight:700;
+}
+
+.booking-status.completed{
+  background:#dcfce7;
+  color:#15803d;
+}
+
+.booking-status.upcoming{
+  background:#dbeafe;
+  color:#1d4ed8;
+}
+
+.booking-status.cancelled{
+  background:#fee2e2;
+  color:#dc2626;
+}
+
+/* =========================
+   DETAILS
+========================= */
+
+.booking-details{
+  display:grid;
+
+  grid-template-columns:
+  repeat(3,1fr);
+
+  gap:20px;
+
+  margin-bottom:35px;
+}
+
+.booking-detail-box{
+  background:#f8fafc;
+
+  padding:22px;
+
+  border-radius:18px;
+
+  border:1px solid #e5e7eb;
+}
+
+.booking-detail-box p{
+  font-size:14px;
+  color:#6b7280;
+
+  margin-bottom:10px;
+}
+
+.booking-detail-box h4{
+  font-size:18px;
+  color:#111827;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.booking-buttons{
+  display:flex;
+  gap:18px;
+
+  flex-wrap:wrap;
+}
+
+.view-btn,
+.cancel-btn{
+  border:none;
+
+  padding:14px 28px;
+
+  border-radius:14px;
+
+  font-size:15px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.view-btn{
+  background:#05058c;
+  color:white;
+}
+
+.view-btn:hover{
+  background:#0b0bb8;
+  transform:translateY(-2px);
+}
+
+.cancel-btn{
+  background:#c9a343;
+  color:white;
+}
+
+.cancel-btn:hover{
+  opacity:.9;
+  transform:translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+  .booking-card{
+    grid-template-columns:1fr;
+  }
+
+  .booking-image{
+    height:280px;
+  }
+
+  .booking-details{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .booking-hero{
+    height:280px;
+  }
+
+  .booking-hero-content h1{
+    font-size:40px;
+  }
+
+  .booking-hero-content p{
+    font-size:15px;
+  }
+
+  .booking-content{
+    padding:25px;
+  }
+
+  .booking-top{
+    flex-direction:column;
+  }
+
+  .booking-top h2{
+    font-size:26px;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .booking-buttons{
+    flex-direction:column;
+  }
+
+  .view-btn,
+  .cancel-btn{
+    width:100%;
+  }
+
+}
