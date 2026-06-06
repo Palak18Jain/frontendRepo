@@ -21,6 +21,7 @@ import VehicleListing from "./pages/VehicleListing";
 import VehicleDetails from "./pages/VehicleDetails";
 import Profile from "./pages/Profile";
 import MyBookings from "./pages/MyBooking";
+import BookNow from "./pages/BookNow";
 
 
 function App() {
@@ -48,6 +49,7 @@ function App() {
        <Route path="/explore-vehicles" element={<ExploreVehicles />} />
        <Route path="/profile" element={<Profile />} />
        <Route path="/my-bookings" element={<MyBookings />} />
+       <Route path="/book-now" element={<BookNow />} />
       </Routes>
 
       <Footer />

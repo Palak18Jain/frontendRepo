@@ -5,7 +5,7 @@ const BASE_URL =
 
 export const registerUser = async (userData) => {
   return axios.post(
-    `${BASE_URL}/auth.php`,
+    `${BASE_URL}/auth.php?action=register`,
     userData
   );
 };
@@ -41,5 +41,33 @@ export const updateProfile = async (userData) => {
         Authorization: `Bearer ${token}`,
       },
     }
+  );
+};
+
+export const forgotPassword = async (emailData) => {
+  return axios.post(
+    `${BASE_URL}/auth.php?action=forgot-password`,
+    emailData
+  );
+};
+
+export const verifyOtp = async (otpData) => {
+  return axios.post(
+    `${BASE_URL}/auth.php?action=verify-otp`,
+    otpData
+  );
+};
+
+export const resetPassword = async (resetData) => {
+  return axios.post(
+    `${BASE_URL}/auth.php?action=reset-password`,
+    resetData
+  );
+};
+
+export const resendOtp = async (emailData) => {
+  return axios.post(
+    `${BASE_URL}/auth.php?action=resend-otp`,
+    emailData
   );
 };

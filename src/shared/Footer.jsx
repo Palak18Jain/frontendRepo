@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import logoImg from "../assets/Alaukik tours logo.png";
 import "../styleCss/Footer.css";
 
 function Footer() {
@@ -60,26 +61,7 @@ function Footer() {
           <div className="footer-brand">
 
             <Link to="/" className="footer-logo">
-              <div className="logo-top">
-
-                <span className="logo1-blue">
-                  Al
-                </span>
-
-                <span className="logo1-gold">
-                  au
-                </span>
-
-                <span className="logo1-blue">
-                  kik
-                </span>
-
-
-              </div>
-              <div><span className="logo-sub">
-                TOUR AND TRAVELS
-              </span>
-              </div>
+              <img src={logoImg} alt="Alaukik Tour & Travels" className="logo-img" />
             </Link>
 
             <p className="brand-text">

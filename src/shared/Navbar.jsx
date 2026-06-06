@@ -2,6 +2,7 @@ import { useState, useEffect, useContext, useRef } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { AuthContext } from "../Context/AuthContext";
 import { User } from "lucide-react";
+import logoImg from "../assets/Alaukik tours logo.png";
 import "../styleCss/Navbar.css";
 
 function Navbar() {
@@ -49,12 +50,7 @@ function Navbar() {
       <nav className="navbar-container">
         {/* LOGO */}
         <NavLink to="/" className="logo">
-          <div className="logo-top">
-            <span className="logo1-blue">Al</span>
-            <span className="logo1-gold">au</span>
-            <span className="logo1-blue">kik</span>
-          </div>
-          <span className="logo-sub">TOUR AND TRAVELS</span>
+          <img src={logoImg} alt="Alaukik Tour & Travels" className="logo-img" />
         </NavLink>
 
         {/* DESKTOP NAV */}
@@ -73,7 +69,10 @@ function Navbar() {
         </ul>
 
         {/* DYNAMIC DESKTOP BUTTONS / PROFILE DROPDOWN */}
-        <div className="desktop-buttons">
+        <div className="desktop-buttons" style={{ display: "flex", gap: "12px" }}>
+          <NavLink to="/book-now" className="login-btn">
+            Book Now
+          </NavLink>
           {token ? (
             <div className="profile-dropdown-container" ref={dropdownRef}>
               <div
@@ -168,6 +167,13 @@ function Navbar() {
           </ul>
 
           <div className="mobile-buttons" style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+            <NavLink
+              to="/book-now"
+              onClick={() => setIsOpen(false)}
+              className="mobile-login-btn"
+            >
+              Book Now
+            </NavLink>
             {token ? (
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 16px", background: "#f9fafb", borderRadius: "12px" }}>
